@@ -2,12 +2,9 @@
 <!-- ==================== MAIM HACKER | GITHUB PROFILE ==================== -->
 
 <!-- 🔥 CUSTOM CYBERPUNK BANNER -->
-[<p align="center">
-  <a href="https://ibb.co.com/Ndp31rQz">
-    <img src="https://i.ibb.co.com/Ndp31rQz/Maim-Hacker-Neon-Cyberpunk-Banner.png" width="100%" alt="Maim Hacker Neon Cyberpunk Banner"/>
-  </a>
-</p>](https://readme-typing-svg.demolab.com/demo/?weight=700&size=13&color=F71111&multiline=true&lines=Im+Hacker+in+bangladesh;I+read+source+code+like+a+bedtime+story.)
-
+<p align="center">
+  <img src="./banner.png" alt="Maim Hacker Banner" width="100%">
+</p>
 <!-- ⚡ TYPING INTRO -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Ethical+Hacker+%7C+Penetration+Tester;Software+Engineer+%7C+Cybersecurity;Web+Security+%7C+Bug+Bounty+Hunter;Breaking+Systems+to+Build+Them+Stronger" alt="Typing introduction"/>
