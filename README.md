@@ -1,219 +1,158 @@
-<!-- ==================== MAIM HACKER | GITHUB PROFILE README ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Maim%20Hacker&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Ethical%20Hacker%2C%20Penetration%20Tester%20%26%20Software%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
 
-<!-- 🔥 CUSTOM NEON CYBERPUNK BANNER -->
 <p align="center">
-  <a href="https://ibb.co.com/Ndp31rQz">
-    <img src="https://i.ibb.co.com/Ndp31rQz/Maim-Hacker-Neon-Cyberpunk-Banner.png" width="100%" alt="Maim Hacker Neon Cyberpunk Banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=I%20build%20secure%20software%20by%20day%20and%20break%20systems%20by%20night%20to%20make%20the%20digital%20world%20safer.%22*%20%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%BB" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=maim-yeager">
+    <img src="https://komarev.com/ghpvc/?username=maim-yeager&label=Profile%20views&color=00FFFF&style=flat-square" alt="maim-yeager's profile views" />
   </a>
 </p>
 
-<!-- ⚡ ANIMATED TYPING INTRO -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Ethical+Hacker+%7C+Penetration+Tester;Software+Engineer+%7C+Cybersecurity+Enthusiast;Web+Security+%7C+Bug+Bounty+Hunter;Breaking+Systems+to+Build+Them+Stronger" alt="Typing introduction" />
-</p>
+## 📌 About Me
+- 🔭 I’m currently working on **Web Application Security & Scalable Software Solutions**
+- 🌱 I’m currently exploring **Advanced Exploit Development, Cloud Security & DevSecOps**
+- 🐞 Passionate about **Bug Bounty Hunting, Vulnerability Assessment & CTF Challenges**
+- 💬 Ask me about **Penetration Testing, Network Security, Full-Stack Development, Python & Linux**
+- 📫 How to reach me: **your.email@example.com**
+- ⚡ Fun fact: **I break things to make them stronger! 🔐**
 
-<!-- 👁️ PROFILE VIEWS -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maim-yeager&label=Profile%20Views&color=00FFFF&style=flat-square" alt="Profile views"/>
-</p>
 
-<!-- 🏆 TOP BADGE -->
-<p align="center">
-  <img src="https://img.shields.io/badge/PROFILE-MAIM%20HACKER-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="Maim Hacker"/>
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-000000?style=for-the-badge&logo=hackthebox&logoColor=green" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00FF41?style=for-the-badge&logo=statuspage&logoColor=black" alt="Active"/>
-</p>
+## 🧠 My Focus Areas
+- Web Application Penetration Testing & Vulnerability Assessment
+- Bug Bounty Hunting & Responsible Vulnerability Disclosure
+- Full-Stack Software Development & Scalable System Architecture
+- Network Security, Packet Analysis & Threat Intelligence
+- Secure Code Review & DevSecOps Integration
+- API Security Testing & Authentication Bypass Prevention
+- Security Automation & Custom Exploit Scripting (Python/Bash)
+- Linux System Administration & Server Hardening
 
----
-
-## 🧑‍💻 About Me
-
-- 🔐 Exploring **Cybersecurity, Ethical Hacking & Penetration Testing**
-- 🌐 Working on **Web Application Security & Scalable Software Solutions**
-- 🐞 Interested in **Bug Bounty Hunting, Vulnerability Research & CTFs**
-- 🛡️ Learning **Advanced Exploit Development, Cloud Security & DevSecOps**
-- 💻 Passionate about **Software Engineering & Secure Application Development**
-- 🐧 Linux enthusiast and security tool researcher
-- ⚡ My philosophy: **Break to Learn. Learn to Secure.**
-- 📫 Email: **xtmaim28@gmail.com**
-
----
-
-## 🎯 My Focus Areas
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Web%20Security-FF0000?style=flat-square&logo=owasp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Penetration%20Testing-000000?style=flat-square&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bug%20Bounty-00FF41?style=flat-square&logo=hackerone&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Network%20Security-0078D4?style=flat-square&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DevSecOps-222222?style=flat-square&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/API%20Security-FF6F00?style=flat-square&logo=postman&logoColor=white"/>
-</p>
-
-- Web Application Penetration Testing
-- Vulnerability Assessment & Security Auditing
-- Bug Bounty & Responsible Disclosure
-- Network Security & Packet Analysis
-- API Security & Authentication Testing
-- Secure Code Review
-- Security Automation with Python & Bash
-- Linux System Administration & Hardening
-- Full-Stack Software Development
-- Cloud Security & DevSecOps
-
----
 
 ## 📊 GitHub Stats & Trophies
-
 <p align="center">
   <a href="https://github.com/maim-yeager">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=maim-yeager&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="GitHub Stats"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=maim-yeager&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="maim-yeager's GitHub Stats" />
   </a>
-  <img width="49%" src="https://streak-stats.demolab.com/?user=maim-yeager&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=maim-yeager&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="maim-yeager's GitHub Streak" width="49%" />
 </p>
-
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=maim-yeager&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="GitHub Trophies"/>
+  <img src="https://trophy.ryglcloud.net/?username=maim-yeager&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Maim Hacker's GitHub Trophies" />
 </p>
-
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maim-yeager&theme=highcontrast&radius=10" alt="GitHub Activity Graph"/>
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=maim-yeager&theme=highcontrast&radius=10" alt="maim-yeager's Activity Graph" />
 </p>
+<div align="center">
+  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
+</div>
 
-<!-- 🌆 3D CITY -->
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View" width="100%"/>
-</p>
-
----
 
 ## 🛠️ Languages & Tools
 
-### 💻 Programming Languages
-
+<h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" alt="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" alt="C++"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="45" alt="C#"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="45" alt="PHP"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="45" alt="Go"/>
-  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" width="45" alt="Rust"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" width="45" alt="Swift"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="40" />
+
 </p>
 
-### 🎨 Frontend Development
-
+<h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" alt="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="45" alt="Vue"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="45" alt="Angular"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="45" alt="Next.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" alt="CSS3"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" alt="Tailwind"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" width="45" alt="Bootstrap"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" />&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
+
 </p>
 
-### ⚙️ Backend Development
-
+<h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45" alt="Express"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="45" alt="Django"/>
-  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" width="45" alt="Flask"/>
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="45" alt="Spring"/>
-  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" width="45" alt="Laravel"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" />
+
 </p>
 
-### 🗄️ Database
-
+<h3 align="center">Database</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" alt="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="45" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="45" alt="Redis"/>
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" width="45" alt="SQLite"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+
 </p>
 
-### ☁️ DevOps & Cloud
-
+<h3 align="center">DevOps & Cloud</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45" alt="Docker"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="45" alt="Kubernetes"/>
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="45" alt="AWS"/>
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="45" alt="Google Cloud"/>
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="45" alt="Azure"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" width="45" alt="Jenkins"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
+
 </p>
 
-### 🔧 Tools
-
+<h3 align="center">Tools</h3>
 <p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" alt="Git"/>
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" width="45" alt="VS Code"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" alt="Figma"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" alt="Postman"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" width="45" alt="Webpack"/>
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" width="45" alt="Vite"/>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+
 </p>
-
----
-
-## 📚 Most Used Languages
 
 <p align="center">
   <a href="https://github.com/maim-yeager">
-    <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=maim-yeager&langs_count=8&layout=compact&theme=highcontrast&border_radius=10" alt="Top Languages"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=maim-yeager&langs_count=8&layout=compact&theme=highcontrast&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://stats.pphat.top/languages?username=maim-yeager" alt="Top Languages"/>
-</p>
-
----
+![Top language](https://stats.pphat.top/languages?username=maim-yeager)
+<br/>
 
 ## 🔗 Connect with Me
-
 <p align="center">
   <a href="https://wa.me/38701833515655">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" width="45" alt="WhatsApp"/>
-  </a>
-  &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.youtube.com/@story-maim">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" width="45" alt="YouTube"/>
-  </a>
-  &nbsp;&nbsp;
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
+  </a>&nbsp;&nbsp;
   <a href="mailto:xtmaim28@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" width="45" alt="Gmail"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://win-tour-wb.vercel.app">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" width="45" alt="Website"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/maim-yeager">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" alt="GitHub"/>
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.win-tour-wb.vercel.app">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
   </a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
 
-<!-- 🟢 PACMAN CONTRIBUTION GRAPH -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg"/>
-  </picture>
-</p>
-
-<!-- ⚡ FOOTER ANIMATION -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" width="100%" alt="Animated Footer"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
 </div>
 
-<!-- ==================== END | MAIM HACKER ==================== -->
