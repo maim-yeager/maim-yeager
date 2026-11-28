@@ -1,221 +1,166 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Maim%20Hacker&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Ethical%20Hacker%2C%20Penetration%20Tester%20%26%20Software%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
 
-<!-- 🏆 TOP 1 GITHUB BADGE -->
 <p align="center">
-  <a href="https://github.com/maim-yeager">
-    <img src="https://img.shields.io/badge/🏆%20TOP%201-GITHUB-FFD700?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Top 1 GitHub" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=I%20build%20secure%20software%20by%20day%20and%20break%20systems%20by%20night%20to%20make%20the%20digital%20world%20safer.%22*%20%F0%9F%9B%A1%EF%B8%8F%F0%9F%92%BB" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=maim-yeager">
+    <img src="https://komarev.com/ghpvc/?username=maim-yeager&label=Profile%20views&color=00FFFF&style=flat-square" alt="maim-yeager's profile views" />
   </a>
 </p>
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:ff0000&height=220&section=header&text=MAIM%20HACKER&fontSize=65&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20%7C%20Software%20Engineering&descAlignY=65&descSize=18" width="100%" />
+## 📌 About Me
+- 🔭 I’m currently working on **Web Application Security & Scalable Software Solutions**
+- 🌱 I’m currently exploring **Advanced Exploit Development, Cloud Security & DevSecOps**
+- 🐞 Passionate about **Bug Bounty Hunting, Vulnerability Assessment & CTF Challenges**
+- 💬 Ask me about **Penetration Testing, Network Security, Full-Stack Development, Python & Linux**
+- 📫 How to reach me: **your.email@example.com**
+- ⚡ Fun fact: **I break things to make them stronger! 🔐**
 
-<!-- Animated Typing Quote -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF0000&center=true&vCenter=true&width=850&lines=Ethical+Hacker+%7C+Security+Researcher;Full+Stack+Software+Engineer;Web+Application+Security;Bug+Bounty+%7C+Penetration+Testing;Building+%7C+Learning+%7C+Securing" alt="Typing introduction" />
-</p>
-
-<!-- Profile Views & Status Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maim-yeager&label=PROFILE%20VIEWS&color=ff0000&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/maim-yeager?label=FOLLOWERS&style=for-the-badge&color=000000&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-red?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00ff00?style=for-the-badge" alt="Status" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-- 👨‍💻 **Name:** Maim Yeager (`Maim Hacker`)
-- 🛡️ **Role:** Ethical Hacker, Cybersecurity Enthusiast & Software Engineer
-- 🔭 **Currently Working On:** Web Application Security & Scalable Software Solutions
-- 🌱 **Currently Exploring:** Advanced Security Research, Cloud Security & DevSecOps
-- 🐞 **Passionate About:** Bug Bounty Hunting, Vulnerability Assessment & CTF Challenges
-- 💬 **Ask Me About:** Penetration Testing, Web Security, API Security, Python & Linux
-- 📫 **Contact:** Add your email here
-- ⚡ **Mindset:** *I break things in authorized labs to understand how to make them stronger.*
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/maim-yeager">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com">
-    <img src="https://img.shields.io/badge/Twitter-Profile-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://hackerone.com">
-    <img src="https://img.shields.io/badge/HackerOne-Research-494649?style=for-the-badge&logo=hackerone&logoColor=white" />
-  </a>
-  <a href="https://tryhackme.com">
-    <img src="https://img.shields.io/badge/TryHackMe-Learning-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" />
-  </a>
-</p>
-
----
 
 ## 🧠 My Focus Areas
+- Web Application Penetration Testing & Vulnerability Assessment
+- Bug Bounty Hunting & Responsible Vulnerability Disclosure
+- Full-Stack Software Development & Scalable System Architecture
+- Network Security, Packet Analysis & Threat Intelligence
+- Secure Code Review & DevSecOps Integration
+- API Security Testing & Authentication Bypass Prevention
+- Security Automation & Custom Exploit Scripting (Python/Bash)
+- Linux System Administration & Server Hardening
 
-- 🎯 Web Application Penetration Testing & Vulnerability Assessment
-- 🐞 Bug Bounty Hunting & Responsible Vulnerability Disclosure
-- 💻 Full-Stack Software Development & Scalable System Architecture
-- 🌐 Network Security & Packet Analysis
-- 🔍 Secure Code Review & DevSecOps
-- 🔐 API Security & Authentication Security
-- ⚙️ Security Automation & Python/Bash Scripting
-- 🐧 Linux System Administration & Server Hardening
 
----
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/maim-yeager">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=maim-yeager&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="maim-yeager's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=maim-yeager&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="maim-yeager's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=maim-yeager&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Maim Hacker's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=maim-yeager&theme=highcontrast&radius=10" alt="maim-yeager's Activity Graph" />
+</p>
+<p align="center">
+  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
+</p>
 
-## 🏆 Featured & Top Repositories
+
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift" width="40" />
+
+</p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" />&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
+
+</p>
+
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+
+</p>
 
 <p align="center">
   <a href="https://github.com/maim-yeager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=maim-yeager&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/maim-yeager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=maim-yeager&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=maim-yeager&langs_count=8&layout=compact&theme=highcontrast&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
+![Top language](https://stats.pphat.top/languages?username=maim-yeager)
+<br/>
+
+## 🔗 Connect with Me
 <p align="center">
-  <a href="https://github.com/maim-yeager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=maim-yeager&repo=YOUR_REPO_3&theme=tokyonight&hide_border=true" />
+  <a href="https://wa.me/38701833515655">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@story-maim">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:xtmaim28@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.win-tour-wb.vercel.app">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
   </a>
-  <a href="https://github.com/maim-yeager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=maim-yeager&repo=YOUR_REPO_4&theme=tokyonight&hide_border=true" />
-  </a>
 </p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
 
-## 🛡️ Cybersecurity & Penetration Testing Arsenal
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white" />
-</p>
+🛡️ Ethical Hacker & Software Engineer Quotes
 
----
-
-## 💻 Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,cpp,c,cs,php,go,rust,swift,bash" />
-</p>
-
----
-
-## 🎨 Frontend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,angular,nextjs,tailwind,bootstrap" />
-</p>
-
----
-
-## ⚙️ Backend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,spring,php,laravel" />
-</p>
-
----
-
-## 🗄️ Database & Storage
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,firebase,supabase" />
-</p>
-
----
-
-## 🚀 DevOps, Cloud & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,githubactions,vercel,cloudflare,aws,nginx" />
-</p>
-
----
-
-## 🧰 Development Environment
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,figma,idea" />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=maim-yeager&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maim-yeager&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=maim-yeager&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=maim-yeager&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=maim-yeager&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/maim-yeager/maim-yeager/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
----
-
-## 💭 Developer Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
----
-
-<p align="center">
-  <b>⚡ Think Like An Attacker | Build Like An Engineer | Secure Like A Professional ⚡</b>
-</p>
-
-<!-- Animated Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:1a1a1a,100:000000&height=120&section=footer" width="100%" />
-</p>
-
-<p align="center">
-  <b>Developed by Maim Hacker</b>
-</p>
+• "I build secure software by day and break systems by night to make the digital world safer."
+• "Security isn't a product, it's a mindset—written in clean code and tested against the unexpected."
+• "To protect a system, you must first think like the one trying to break it."
+• "Engineering scalable solutions with code, fortifying them with security."
+• "Breaking boundaries in code, securing systems against threats."
+• "Every line of code is a doorway; my job is to build it right and lock it tight.
